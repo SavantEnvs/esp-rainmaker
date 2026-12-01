@@ -1,0 +1,7 @@
+/* {otaurl JSON, job handed to the OTA callback ("" = none), otastatus publishes with "ts":T} */
+{"{\"ota_job_id\":\"job-1\",\"url\":\"https://example.com/fw.bin\",\"file_md5\":\"0123456789abcdef0123456789abcdef\",\"fw_version\":\"1.2.3\",\"file_size\":123456,\"metadata\":{\"a\":1}}", "url=https://example.com/fw.bin job=job-1 fw=1.2.3 md5=0123456789abcdef0123456789abcdef size=123456 meta={\"a\":1}", "{\"ota_job_id\":\"job-1\",\"status\":\"in-progress\",\"additional_info\":\"Starting OTA Upgrade\",\"ts\":T}"},
+{"{\"ota_job_id\":\"job-2\",\"url\":\"https://example.com/fw.bin\"}", "url=https://example.com/fw.bin job=job-2 fw=(null) md5=(null) size=0 meta=(null)", "{\"ota_job_id\":\"job-2\",\"status\":\"in-progress\",\"additional_info\":\"Starting OTA Upgrade\",\"ts\":T}"},
+{"{\"ota_job_id\":\"job-3\"}", "", "{\"ota_job_id\":\"job-3\",\"status\":\"failed\",\"additional_info\":\"Aborted. URL not found in JSON\",\"ts\":T}"},
+{"{\"url\":\"https://x\"}", "", "{\"status\":\"failed\",\"additional_info\":\"Aborted. OTA Updated ID not found in JSON\",\"ts\":T}"},
+{"{\"ota_job_id\":\"j\\u00e9\\\"4\",\"url\":\"http://h/A\",\"fw_version\":\"\",\"file_size\":-1,\"metadata\":{\"k\":[1,{\"x\":null}]}}", "url=http://h/A job=jé\"4 fw=(null) md5=(null) size=-1 meta={\"k\":[1,{\"x\":null}]}", "{\"ota_job_id\":\"jé\\\"4\",\"status\":\"in-progress\",\"additional_info\":\"Starting OTA Upgrade\",\"ts\":T}"},
+{"not json", "", "{\"status\":\"failed\",\"additional_info\":\"Aborted. JSON Payload error\",\"ts\":T}"},

@@ -1,0 +1,1 @@
+[{"id":"sr1","name":"Dawn","operation":"add","triggers":[{"srsm":-30,"d":127,"lat":18.52,"lon":73.85}],"validity":{"start":1700000000,"end":1900000000},"action":{"Light":{"Power":true}}}]

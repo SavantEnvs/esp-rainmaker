@@ -1,0 +1,9 @@
+project: savantenvs/esp-rainmaker
+target: set-params
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/set-params/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_set_params
+    libfuzzer: true
+    timeout: 10

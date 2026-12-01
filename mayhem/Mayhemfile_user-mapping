@@ -1,0 +1,9 @@
+project: savantenvs/esp-rainmaker
+target: user-mapping
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/user-mapping/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_user_mapping
+    libfuzzer: true
+    timeout: 10

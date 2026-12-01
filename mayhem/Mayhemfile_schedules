@@ -1,0 +1,9 @@
+project: savantenvs/esp-rainmaker
+target: schedules
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/schedules/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_schedules
+    libfuzzer: true
+    timeout: 10

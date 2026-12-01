@@ -1,0 +1,1 @@
+{"Schedule":{"Schedules":[{"id":"a1","name":"Evening","operation":"add","triggers":[{"m":60,"d":127}],"action":{"Thing":{"Level":2}}},{"id":"a1","operation":"edit","name":"Renamed"},{"id":"a1","operation":"disable"}]}}

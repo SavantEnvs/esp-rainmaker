@@ -1,0 +1,4 @@
+/* {user id, secret, handler rc, response status (0 = Success), mapping JSON published on user/mapping} */
+{"user-1", "secret-1", 0, 0, "{\"node_id\":\"fuzznode0001\",\"user_id\":\"user-1\",\"secret_key\":\"secret-1\"}"},
+{"", "secret-2", 0, 0, "{\"node_id\":\"fuzznode0001\",\"user_id\":\"\",\"secret_key\":\"secret-2\"}"},
+{"esp-rmaker", "failed", 0, 0, "{\"node_id\":\"fuzznode0001\",\"user_id\":\"esp-rmaker\",\"secret_key\":\"failed\"}"},
