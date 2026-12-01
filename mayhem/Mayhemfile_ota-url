@@ -1,0 +1,9 @@
+project: savantenvs/esp-rainmaker
+target: ota-url
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ota-url/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_ota_url
+    libfuzzer: true
+    timeout: 10

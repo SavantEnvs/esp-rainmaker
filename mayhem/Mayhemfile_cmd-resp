@@ -1,0 +1,9 @@
+project: savantenvs/esp-rainmaker
+target: cmd-resp
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cmd-resp/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_cmd_resp
+    libfuzzer: true
+    timeout: 10

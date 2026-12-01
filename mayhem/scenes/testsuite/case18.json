@@ -1,0 +1,1 @@
+[{"id":"s1","name":"Night","operation":"add","action":{"Light":{"Power":false,"Brightness":5}}},{"id":"s1","operation":"activate"}]

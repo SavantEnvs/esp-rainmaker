@@ -1,0 +1,1 @@
+[{"id":"ab12","name":"Morning","operation":"add","triggers":[{"m":420,"d":31}],"action":{"Light":{"Power":true}}}]

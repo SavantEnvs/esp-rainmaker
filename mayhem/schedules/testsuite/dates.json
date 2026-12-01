@@ -1,0 +1,1 @@
+[{"id":"dt1","name":"Yearly","operation":"add","flags":1,"info":"x","triggers":[{"m":600,"dd":15,"mm":4095,"yy":2027,"r":true}],"action":{"Thing":{"Label":"bday"}}},{"id":"dt1","operation":"enable"}]
